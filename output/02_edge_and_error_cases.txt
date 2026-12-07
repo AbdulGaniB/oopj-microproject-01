@@ -1,0 +1,118 @@
+# Edge / error cases: invalid input, negative, decimal, empty, too large, 0, 1, largest 12-digit prime, invalid menu choice
+# Command: java -cp out Main   (user input shown after each prompt)
+
+**************************************************
+          NUMBER PROPERTY EXPLORER
+   Prime | Composite | Perfect | Armstrong |
+   Palindrome | Factors
+**************************************************
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 1
+Enter a number (0 to 999999999999): abc
+  Invalid input 'abc'. Please enter a whole number.
+Enter a number (0 to 999999999999): -5
+  Out of range. Enter a value between 0 and 999999999999.
+Enter a number (0 to 999999999999): 12.5
+  Invalid input '12.5'. Please enter a whole number.
+Enter a number (0 to 999999999999): 
+  Invalid input ''. Please enter a whole number.
+Enter a number (0 to 999999999999): 1000000000000
+  Out of range. Enter a value between 0 and 999999999999.
+Enter a number (0 to 999999999999): 0
+
+==================================================
+  PROPERTY REPORT FOR 0
+==================================================
+  Digits         : 1
+  Sum of digits  : 0
+  Reverse        : 0
+  Even / Odd     : Even
+
+  Prime          : NO
+  Composite      : NO
+                   (0 is neither prime nor composite)
+  Perfect        : NO
+  Armstrong      : YES  (1-digit check)
+  Palindrome     : YES  (reverse is 0)
+
+  Factors        : every non-zero integer divides 0
+
+  SUMMARY: 0 is Armstrong, Palindrome (2 of 5 properties).
+==================================================
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 1
+Enter a number (0 to 999999999999): 1
+
+==================================================
+  PROPERTY REPORT FOR 1
+==================================================
+  Digits         : 1
+  Sum of digits  : 1
+  Reverse        : 1
+  Even / Odd     : Odd
+
+  Prime          : NO
+  Composite      : NO
+                   (1 is neither prime nor composite)
+  Perfect        : NO
+  Armstrong      : YES  (1-digit check)
+  Palindrome     : YES  (reverse is 1)
+
+  Factor count   : 1
+  Factors        : 1
+
+  SUMMARY: 1 is Armstrong, Palindrome (2 of 5 properties).
+==================================================
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 1
+Enter a number (0 to 999999999999): 999999999989
+
+==================================================
+  PROPERTY REPORT FOR 999999999989
+==================================================
+  Digits         : 12
+  Sum of digits  : 107
+  Reverse        : 989999999999
+  Even / Odd     : Odd
+
+  Prime          : YES
+  Composite      : NO
+  Perfect        : NO  (proper divisors add up to 1, deficient)
+  Armstrong      : NO  (12-digit check)
+  Palindrome     : NO  (reverse is 989999999999)
+
+  Factor count   : 2
+  Factors        : 1, 999999999989
+
+  SUMMARY: 999999999989 is Prime (1 of 5 properties).
+==================================================
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 7
+  Out of range. Enter a value between 0 and 3.
+Enter your choice: 0
+
+Thank you for using Number Property Explorer!

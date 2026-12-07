@@ -1,0 +1,134 @@
+# Normal cases: perfect (28), Armstrong (153), palindrome (12321), prime (97)
+# Command: java -cp out Main   (user input shown after each prompt)
+
+**************************************************
+          NUMBER PROPERTY EXPLORER
+   Prime | Composite | Perfect | Armstrong |
+   Palindrome | Factors
+**************************************************
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 1
+Enter a number (0 to 999999999999): 28
+
+==================================================
+  PROPERTY REPORT FOR 28
+==================================================
+  Digits         : 2
+  Sum of digits  : 10
+  Reverse        : 82
+  Even / Odd     : Even
+
+  Prime          : NO
+  Composite      : YES
+  Perfect        : YES  (proper divisors add up to 28, equal)
+  Armstrong      : NO  (2-digit check)
+  Palindrome     : NO  (reverse is 82)
+
+  Factor count   : 6
+  Factors        : 1, 2, 4, 7, 14, 28
+
+  SUMMARY: 28 is Composite, Perfect (2 of 5 properties).
+==================================================
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 1
+Enter a number (0 to 999999999999): 153
+
+==================================================
+  PROPERTY REPORT FOR 153
+==================================================
+  Digits         : 3
+  Sum of digits  : 9
+  Reverse        : 351
+  Even / Odd     : Odd
+
+  Prime          : NO
+  Composite      : YES
+  Perfect        : NO  (proper divisors add up to 81, deficient)
+  Armstrong      : YES  (3-digit check)
+  Palindrome     : NO  (reverse is 351)
+
+  Factor count   : 6
+  Factors        : 1, 3, 9, 17, 51, 153
+
+  SUMMARY: 153 is Composite, Armstrong (2 of 5 properties).
+==================================================
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 1
+Enter a number (0 to 999999999999): 12321
+
+==================================================
+  PROPERTY REPORT FOR 12321
+==================================================
+  Digits         : 5
+  Sum of digits  : 9
+  Reverse        : 12321
+  Even / Odd     : Odd
+
+  Prime          : NO
+  Composite      : YES
+  Perfect        : NO  (proper divisors add up to 5970, deficient)
+  Armstrong      : NO  (5-digit check)
+  Palindrome     : YES  (reverse is 12321)
+
+  Factor count   : 9
+  Factors        : 1, 3, 9, 37, 111, 333, 1369, 4107, 12321
+
+  SUMMARY: 12321 is Composite, Palindrome (2 of 5 properties).
+==================================================
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 1
+Enter a number (0 to 999999999999): 97
+
+==================================================
+  PROPERTY REPORT FOR 97
+==================================================
+  Digits         : 2
+  Sum of digits  : 16
+  Reverse        : 79
+  Even / Odd     : Odd
+
+  Prime          : YES
+  Composite      : NO
+  Perfect        : NO  (proper divisors add up to 1, deficient)
+  Armstrong      : NO  (2-digit check)
+  Palindrome     : NO  (reverse is 79)
+
+  Factor count   : 2
+  Factors        : 1, 97
+
+  SUMMARY: 97 is Prime (1 of 5 properties).
+==================================================
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 0
+
+Thank you for using Number Property Explorer!

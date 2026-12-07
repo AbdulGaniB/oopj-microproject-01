@@ -1,0 +1,69 @@
+# Range search (start > end is swapped), range too large, demo summaries
+# Command: java -cp out Main   (user input shown after each prompt)
+
+**************************************************
+          NUMBER PROPERTY EXPLORER
+   Prime | Composite | Perfect | Armstrong |
+   Palindrome | Factors
+**************************************************
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 2
+Enter start of range: 500
+Enter end of range  : 1
+(Start was larger than end, so they were swapped.)
+
+Special numbers from 1 to 500:
+  Prime      (95): 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97 ... (70 more)
+  Perfect    (3): 6, 28, 496
+  Armstrong  (13): 1, 2, 3, 4, 5, 6, 7, 8, 9, 153, 370, 371, 407
+  Palindrome (58): 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 22, 33, 44, 55, 66, 77, 88, 99, 101, 111, 121, 131, 141, 151, 161 ... (33 more)
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 2
+Enter start of range: 0
+Enter end of range  : 200000
+Range too large. Please use at most 100000 numbers.
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 3
+
+Demo - one-line summary for each sample number:
+  0 is Armstrong, Palindrome (2 of 5 properties).
+  1 is Armstrong, Palindrome (2 of 5 properties).
+  2 is Prime, Armstrong, Palindrome (3 of 5 properties).
+  6 is Composite, Perfect, Armstrong, Palindrome (4 of 5 properties).
+  7 is Prime, Armstrong, Palindrome (3 of 5 properties).
+  28 is Composite, Perfect (2 of 5 properties).
+  121 is Composite, Palindrome (2 of 5 properties).
+  153 is Composite, Armstrong (2 of 5 properties).
+  370 is Composite, Armstrong (2 of 5 properties).
+  496 is Composite, Perfect (2 of 5 properties).
+  9474 is Composite, Armstrong (2 of 5 properties).
+  12321 is Composite, Palindrome (2 of 5 properties).
+  8128 is Composite, Perfect (2 of 5 properties).
+
+---------------- MENU ----------------
+  1. Explore a number
+  2. Find special numbers in a range
+  3. Demo with well-known numbers
+  0. Exit
+--------------------------------------
+Enter your choice: 0
+
+Thank you for using Number Property Explorer!

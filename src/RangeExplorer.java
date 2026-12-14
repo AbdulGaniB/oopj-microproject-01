@@ -1,10 +1,5 @@
-/**
- * RangeExplorer - scans a range of numbers and lists the ones that have
- * a chosen property. It reuses NumberAnalyzer for every check.
- */
 public class RangeExplorer {
-
-    public static final long MAX_RANGE_SIZE = 100_000;   // keeps the scan quick
+    public static final long MAX_RANGE_SIZE = 100_000;
 
     private final long start;
     private final long end;
@@ -14,7 +9,6 @@ public class RangeExplorer {
         this.end = end;
     }
 
-    /** Lists the primes, perfect, Armstrong and palindrome numbers in the range. */
     public void printSpecialNumbers() {
         System.out.println();
         System.out.println("Special numbers from " + start + " to " + end + ":");
@@ -24,7 +18,6 @@ public class RangeExplorer {
         printMatches("Palindrome", 4);
     }
 
-    /** Prints every number in the range that has the property with the given code. */
     private void printMatches(String name, int propertyCode) {
         int count = 0;
         String list = "";
@@ -39,7 +32,7 @@ public class RangeExplorer {
             }
             if (matches) {
                 count++;
-                if (count <= 25) {                // show the first 25, then just count
+                if (count <= 25) {
                     list += (count > 1 ? ", " : "") + n;
                 }
             }

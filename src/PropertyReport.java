@@ -1,10 +1,5 @@
-/**
- * PropertyReport - turns the results of a NumberAnalyzer into a clean summary.
- * Keeping the printing separate from the checking makes each class do one job.
- */
 public class PropertyReport {
-
-    private static final int MAX_FACTORS_SHOWN = 60;   // keep very long factor lists readable
+    private static final int MAX_FACTORS_SHOWN = 60;
 
     private final NumberAnalyzer analyzer;
 
@@ -12,7 +7,6 @@ public class PropertyReport {
         this.analyzer = analyzer;
     }
 
-    /** Prints the full report for the number. */
     public void print() {
         long n = analyzer.getNumber();
         String line = "==================================================";
@@ -22,14 +16,12 @@ public class PropertyReport {
         System.out.println("  PROPERTY REPORT FOR " + n);
         System.out.println(line);
 
-        // Basic facts
         System.out.println("  Digits         : " + analyzer.countDigits());
         System.out.println("  Sum of digits  : " + analyzer.sumOfDigits());
         System.out.println("  Reverse        : " + analyzer.reverse());
         System.out.println("  Even / Odd     : " + (analyzer.isEven() ? "Even" : "Odd"));
         System.out.println();
 
-        // Each property on its own line with YES / NO
         System.out.println("  Prime          : " + yesNo(analyzer.isPrime()));
         System.out.println("  Composite      : " + yesNo(analyzer.isComposite()));
         if (n < 2) {
@@ -48,7 +40,6 @@ public class PropertyReport {
         System.out.println(line);
     }
 
-    /** Builds one sentence listing every property the number has. */
     public String summary() {
         long n = analyzer.getNumber();
         String result = "";
@@ -82,7 +73,7 @@ public class PropertyReport {
                 System.out.print(", ");
             }
             if ((i + 1) % 10 == 0 && i < shown - 1) {
-                System.out.print("\n                   ");   // wrap every 10 factors
+                System.out.print("\n                   ");
             }
         }
         if (factors.length > shown) {
